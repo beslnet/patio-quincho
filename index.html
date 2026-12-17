@@ -14,10 +14,15 @@
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.55}
-.wrap{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px 64px}
 .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 h1{font-family:Sora,system-ui,sans-serif;font-size:clamp(32px,7vw,46px);line-height:1.08;margin:0}
 .sub{color:var(--muted);margin:14px 0 32px;max-width:56ch}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin:0 0 36px}
+figure{margin:0} figure.g{grid-column:1/-1}
+figure img{display:block;width:100%;height:auto;border-radius:8px}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
+@media (max-width:560px){ .fotos{grid-template-columns:1fr} }
 .links{display:grid;gap:14px}
 a.card{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--wood);border-radius:8px;padding:18px 20px;transition:transform .15s}
 a.card:hover{transform:translateY(-1px)}
@@ -31,10 +36,17 @@ a.card i{font-style:normal;color:var(--wood-deep);font-weight:600}
 </head>
 <body>
 <div class="wrap">
-  <p class="eyebrow">Remodelación de patio · octubre 2026</p>
+  <p class="eyebrow">Remodelación de patio · diciembre 2026</p>
   <h1>Quincho en L</h1>
   <p class="sub">Quincho de obra techado con parrilla, campana, lavacopas y refrigerador; techo fijo
-  sobre la pérgola; porcelanato en todo lo techado; pasto contra el muro y la terraza de estar.</p>
+  sobre la pérgola; porcelanato en todo lo techado; pasto contra el muro, y terraza de estar con
+  muros en deck de tablas tono nogal.</p>
+  <div class="fotos">
+    <figure class="g"><img src="img/patio.jpg" width="1600" height="900" alt="Patio completo: pasto, muro ocre y estar con deck de madera al fondo"><figcaption>El patio completo, mirando al estar</figcaption></figure>
+    <figure class="g"><img src="img/estar.jpg" width="1600" height="900" loading="lazy" alt="Estar techado con muros en deck de tablas nogal"><figcaption>El estar, con deck de tablas separadas</figcaption></figure>
+    <figure><img src="img/quincho.jpg" width="1600" height="900" loading="lazy" alt="Quincho con parrilla de obra, campana y mesones"><figcaption>El quincho</figcaption></figure>
+    <figure><img src="img/hacia-el-quincho.jpg" width="1600" height="900" loading="lazy" alt="Vista desde el estar hacia el quincho"><figcaption>Desde el estar hacia el quincho</figcaption></figure>
+  </div>
   <div class="links">
     <a class="card" href="planos-quincho-en-l.html">
       <b>Planos para cotizar</b>
@@ -42,10 +54,10 @@ a.card i{font-style:normal;color:var(--wood-deep);font-weight:600}
     </a>
     <a class="card" href="recorrido-quincho-3d.html">
       <b>Recorrido 3D</b>
-      <span>Camina el patio en primera persona. En el celular: pulgar izquierdo camina, pulgar derecho mira. <i>Abrir →</i></span>
+      <span>Versión simplificada, para ver distribución y medidas. Camina el patio en primera persona. En el celular: pulgar izquierdo camina, pulgar derecho mira. <i>Abrir →</i></span>
     </a>
   </div>
-  <p class="note">El recorrido 3D necesita internet y funciona mejor en Chrome o Safari.</p>
+  <p class="note">Las imágenes son referenciales: el sol, el tono exacto del muro y el entorno son aproximados. El recorrido 3D necesita internet y funciona mejor en Chrome o Safari.</p>
 </div>
 </body>
 </html>

@@ -101,6 +101,8 @@ tr.total td{border-bottom:2px solid var(--ink);border-top:2px solid var(--ink);f
 .src{font-size:12.5px;color:var(--muted);margin-top:14px;max-width:90ch}
 footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;font-family:"IBM Plex Mono",monospace}
 </style>
+</head>
+<body>
 
 <div class="wrap">
 <header class="top">
@@ -120,7 +122,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
   conversar y pasar el rato. El pasillo de porcelanato bajo la pérgola une las tres sin cruzar el
   pasto. Todo en tres materiales protagonistas más la madera existente.</p>
   <div class="link3d">
-    <p><b>La geometría vigente es la del recorrido 3D</b> (archivo <i>recorrido-quincho-3d.html</i>, enviado junto con este). Ahí se camina el patio en primera persona,
+    <p><b>La geometría vigente es la del recorrido 3D.</b> Ahí se camina el patio en primera persona,
     se compara la iluminación y la decoración, y con la tecla R se hace llover para ver qué queda bajo
     techo.</p>
     <a href="recorrido-quincho-3d.html">Abrir el recorrido 3D →</a>
@@ -167,11 +169,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
     <rect x="261" y="121" width="34" height="33.6" fill="var(--zinc)" opacity=".55"/>
     <line x1="259.5" y1="121" x2="259.5" y2="154.6" stroke="var(--ink)" stroke-width="2"/>
 
-    <!-- pilares: actual (se corre) y nuevas posiciones -->
+    <!-- pilar actual, que se elimina -->
     <circle cx="240.6" cy="104.5" r="6" fill="none" stroke="var(--warn)" stroke-width="1.4" stroke-dasharray="2 2"/>
-    <path d="M240.6 114 V158" stroke="var(--warn)" stroke-width="1.2" fill="none" marker-end="url(#arr)"/>
-    <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="var(--warn)"/></marker></defs>
-    <rect x="238" y="163.8" width="5.2" height="5.2" fill="var(--wood-deep)"/>
     <rect x="238" y="273" width="5.2" height="5.2" fill="var(--wood-deep)"/>
     <rect x="238" y="457.8" width="5.2" height="5.2" fill="var(--wood-deep)"/>
 
@@ -192,6 +191,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 
     <!-- contorno -->
     <path d="M90 46 H297.2 V298 H353.2 V606 H90 Z" class="outwall"/>
+    <!-- deck de muro en el estar (7,40 a 10,00 m y muro de la terraza) -->
+    <path d="M93 460.4 V603 H350" fill="none" stroke="var(--wood-deep)" stroke-width="4.5" stroke-dasharray="9 1.6"/>
     <!-- vanos de la casa -->
     <line x1="297.2" y1="176.5" x2="297.2" y2="258.8" stroke="var(--glass)" stroke-width="6"/>
     <line x1="353.2" y1="332.7" x2="353.2" y2="440.2" stroke="var(--glass)" stroke-width="6"/>
@@ -210,7 +211,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
     <text x="268" y="230" text-anchor="middle" transform="rotate(-90 268 230)" class="zonelbl">PASILLO</text>
     <text x="222" y="487" text-anchor="middle" class="zonelbl">ESTAR</text>
     <text x="199" y="522" text-anchor="middle" class="zonesub">mesa</text>
-    <text x="231" y="110" text-anchor="end" class="zonesub" style="fill:var(--warn)">pilar actual</text>
+    <text x="231" y="110" text-anchor="end" class="zonesub" style="fill:var(--warn)">pilar que se elimina</text>
     <text x="52" y="326" text-anchor="middle" transform="rotate(-90 52 326)" class="zonesub" letter-spacing="3">M U R O</text>
     <text x="193" y="2" text-anchor="middle" class="zonesub" letter-spacing="3">F O N D O</text>
     <text x="222" y="664" text-anchor="middle" class="zonesub" letter-spacing="3">M U R O  T E R R A Z A</text>
@@ -257,11 +258,13 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
       <li><span class="chip" style="background:transparent;border:1.6px dashed var(--wood)"></span>
         <div><b>Bajo techo</b><span>Techo fijo opaco sobre toda la pérgola y un techo nuevo sobre el quincho, de muro a muro y hasta 1,75 m del fondo. Lleva canaleta y una bajada por el pilar de la terraza.</span></div></li>
       <li><span class="chip" style="background:var(--porc-fill);border-color:var(--porc-line)"></span>
-        <div><b>Porcelanato 60 × 60</b><span>En todo lo techado y a la vista. En la zona del quincho va sobre un radier nuevo; bajo la parrilla y los mesones basta el radier. Greige tipo cemento, antideslizante.</span></div></li>
+        <div><b>Porcelanato 60 × 60</b><span>En todo lo techado, incluido todo el radier del quincho, también bajo los mesones. En la zona del quincho va sobre un radier nuevo. Greige tipo cemento, antideslizante.</span></div></li>
       <li><span class="chip" style="background:var(--pasto-fill);border-color:var(--pasto)"></span>
         <div><b>Pasto sintético</b><span>5,20 × 2,50 m contra el muro (medido), desde donde termina el techo del quincho, a 1,75 m del fondo. Es el pasto actual, reinstalado.</span></div></li>
+      <li><span class="chip" style="background:repeating-linear-gradient(90deg,#8A5A34 0 7px,#2A1D12 7px 8px)"></span>
+        <div><b>Deck de muro en el estar</b><span>Tablas horizontales de 9 cm con ranura de 1 cm, en el muro de la terraza (4,70 m) y en los últimos 2,60 m del muro largo: 16 m², todo bajo techo. Sobresale unos 4 cm del muro.</span></div></li>
       <li><span class="chip" style="background:transparent;border:1.4px dashed var(--warn);border-radius:50%"></span>
-        <div><b>Pilar que se corre</b><span>Hoy está a 1,00 m del fondo y deja solo unos 30 cm frente a la L. Pasa a unos 2,15 m, más allá del refrigerador.</span></div></li>
+        <div><b>Pilar que se elimina</b><span>Hoy está a 1,00 m del fondo y deja solo unos 30 cm frente a la L. Lo reemplaza una viga 2 × 6 de 4 m anclada al muro, y el frente de la L queda libre.</span></div></li>
     </ul>
   </div>
   </div>
@@ -304,8 +307,6 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
     <!-- columna del refrigerador (más cerca) -->
     <rect x="328" y="181.6" width="56" height="158.4" fill="url(#deckp2)" stroke="var(--wood-deep)" stroke-width="1.6"/>
     <rect x="328" y="181.6" width="56" height="13" fill="var(--deck)"/>
-    <!-- pilar corrido (en primer plano) -->
-    <rect x="299.5" y="139" width="7" height="201" fill="var(--wood)" stroke="var(--wood-deep)" stroke-width="1"/>
     <!-- piso -->
     <line x1="56" y1="340" x2="470" y2="340" stroke="var(--ink)" stroke-width="2.5"/>
     <!-- cotas -->
@@ -333,12 +334,12 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 <section>
   <p class="secnum">04 — MATERIALIDAD</p>
   <h2>Esquema A, tierra cálida</h2>
-  <p class="lede">Elegido. Los muros perimetrales van con la misma pintura granulada ocre de la casa, en
-  vez del panel PVC, así todo el patio queda envuelto en un solo color. La madera queda en la pérgola,
-  los muebles y los frentes del quincho.</p>
+  <p class="lede">Elegido. Los muros del estar, que quedan bajo techo, van revestidos en deck de tablas de
+  madera separadas. El resto de los muros lleva la misma pintura granulada ocre de la casa.</p>
   <div class="swatches">
     <div class="sw"><div class="c" style="background:linear-gradient(135deg,#CFC9BE 0 50%,#C3BDB2 50%)"></div><div class="t"><b>Porcelanato greige 60×60</b><span>Antideslizante, tipo cemento. En todo lo techado.</span></div></div>
-    <div class="sw"><div class="c" style="background:radial-gradient(circle at 30% 30%,#D2B06A,#B8964F)"></div><div class="t"><b>Granulado ocre</b><span>Muros perimetrales, igual que la casa.</span></div></div>
+    <div class="sw"><div class="c" style="background:radial-gradient(circle at 30% 30%,#D2B06A,#B8964F)"></div><div class="t"><b>Granulado ocre</b><span>Muro largo, hasta los 7,40 m, y fondo. Igual que la casa.</span></div></div>
+    <div class="sw"><div class="c" style="background:repeating-linear-gradient(180deg,#6B4127 0 11px,#774A2E 11px 12px,#1E140D 12px 14px)"></div><div class="t"><b>Deck de muro</b><span>Pino impregnado con protector tono nogal. Solo en el estar.</span></div></div>
     <div class="sw"><div class="c" style="background:repeating-linear-gradient(90deg,#7B5F45 0 10px,#8A6C4F 10px 20px)"></div><div class="t"><b>Deck PVC castaño</b><span>Frentes de mesones y nicho del refrigerador.</span></div></div>
     <div class="sw"><div class="c" style="background:#E8E3D7"></div><div class="t"><b>Estuco blanco hueso</b><span>Cuerpo de la parrilla, campana y ducto.</span></div></div>
     <div class="sw"><div class="c" style="background:linear-gradient(135deg,#46433F,#5A5651)"></div><div class="t"><b>Cubierta gris piedra</b><span>Porcelánico o granito flameado.</span></div></div>
@@ -384,15 +385,16 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
       <tr><td><b>Parrilla de fierro empotrable</b></td><td>Fogón con parrilla de altura regulable, de unos 80 cm de boca.</td><td class="num qty">1 un</td></tr>
       <tr><td><b>Mesones con puertas de guardado</b></td><td>Corrida de 3,70 m contra el fondo más la L de 0,65 m junto a la casa; 0,60 m de fondo y 0,90 m de alto. Frentes en deck PVC castaño y cubierta porcelánica o de granito gris oscuro.</td><td class="num qty">4,35 ml · cubierta 2,9 m²</td></tr>
       <tr><td><b>Nicho del refrigerador</b></td><td>Al final de la L, con costados y mueble superior en deck. Para un refrigerador de 0,60 × 0,64 × 1,70 m, con 3 cm de holgura por lado y ventilación arriba. Medida interior de unos 0,66 × 0,70 × 1,82 m.</td><td class="num qty">1 un</td></tr>
-      <tr><td><b>Radier en la zona del quincho</b></td><td>Radier de 10 cm con malla en 2,50 × 1,75 m, donde hoy está la jardinera. Es la base del quincho y del porcelanato; bajo la parrilla y los mesones no va porcelanato.</td><td class="num qty">4,4 m² · 0,44 m³</td></tr>
-      <tr><td><b>Porcelanato 60 × 60</b></td><td>Exterior antideslizante, greige tipo cemento, con adhesivo flexible. Va en todo lo techado y a la vista. Incluye retirar el piso actual.</td><td class="num qty">26,4 m² útiles · 29 m² de compra</td></tr>
+      <tr><td><b>Radier en la zona del quincho</b></td><td>Radier de 10 cm con malla en 2,50 × 1,75 m, donde hoy está la jardinera. Es la base del quincho y del porcelanato, que cubre todo el radier, también bajo los mesones.</td><td class="num qty">4,4 m² · 0,44 m³</td></tr>
+      <tr><td><b>Porcelanato 60 × 60</b></td><td>Exterior antideslizante, greige tipo cemento, con adhesivo flexible. Va en todo lo techado, incluido todo el radier del quincho. Incluye retirar el piso actual.</td><td class="num qty">37 m² útiles · 41 m² de compra</td></tr>
       <tr><td><b>Pasto sintético</b></td><td>Reinstalar el pasto actual en 5,20 × 2,50 m, con malla antimaleza, arena y adhesivo. Incluye retirar el árbol, las raíces y la jardinera, y dejar el piso nivelado.</td><td class="num qty">13,0 m²</td></tr>
-      <tr><td><b>Pintura granulada</b></td><td>Muros perimetrales en el mismo ocre granulado de la casa: hidrolavado, reparación de la base manchada, sellador y dos manos.</td><td class="num qty">≈ 40 m²</td></tr>
+      <tr><td><b>Pintura granulada</b></td><td>Muro largo hasta los 7,40 m y muro del fondo, en el mismo ocre granulado de la casa: hidrolavado, reparación de la base manchada, sellador y dos manos.</td><td class="num qty">≈ 24 m²</td></tr>
+      <tr><td><b>Deck de muro en el estar</b></td><td>Muro de la terraza (4,70 × 2,20 m) y últimos 2,60 m del muro largo. Tablas horizontales de pino impregnado 1 × 4 cepillado, de unos 9 cm, con ranura de 1 cm y uniones alternadas sobre los listones. Listones verticales cada 60 cm como máximo, anclados al muro; muro y listones pintados de negro mate antes de instalar. Tornillos inoxidables. Protector con color, tono nogal, por todas las caras antes de montar, incluidos los cortes. Probar el tono en un retazo antes de aplicarlo. Dejar la primera tabla a 1 cm o más del piso.</td><td class="num qty">≈ 16 m² · 56 tablas de 3,2 m · 15 listones</td></tr>
 
       <tr class="group"><td colspan="3">Techo y carpintería</td></tr>
-      <tr><td><b>Techo fijo opaco</b></td><td>Cambiar las planchas transparentes, que gotean, por el mismo sistema de los paños que no gotean: tablas de cielo por abajo, fieltro y zinc acanalado del mismo perfil por arriba. Son 6 paños (detalle en 06b), uno sobre la bodega. Más un techo nuevo sobre el quincho, de muro a muro y hasta 1,75 m del fondo, con viga y costaneras, sin pilares en el pasto.</td><td class="num qty">6 paños 18,6 m² · quincho 3,8 m²</td></tr>
+      <tr><td><b>Techo fijo opaco</b></td><td>Cambiar las planchas transparentes, que gotean, por cielo machihembrado de 3/4 × 5, listones 2 × 2, OSB de 9,5 mm, fieltro y zinc 5V igual al existente. Son 6 paños (detalle en 06b), uno sobre la bodega. Más un techo nuevo sobre el quincho, de muro a muro y hasta 1,75 m del fondo, con el mismo sistema sobre vigas 2 × 5, sin pilares en el pasto.</td><td class="num qty">6 paños 18,6 m² · quincho 3,8 m²</td></tr>
       <tr><td><b>Canaleta y bajada</b></td><td>Canaleta por el borde del techo hacia el pasto, y una bajada por el pilar de la terraza hasta la canaleta de piso.</td><td class="num qty">8 ml + 2,6 m</td></tr>
-      <tr><td><b>Correr el primer pilar</b></td><td>Hoy está a 1,00 m del fondo y a 0,97 m de la casa. Debe quedar a unos 2,15 m del fondo, más allá del refrigerador, o bien apoyar la viga en el muro. La solución la propone el carpintero.</td><td class="num qty">1 un</td></tr>
+      <tr><td><b>Eliminar el primer pilar</b></td><td>Hoy está a 1,00 m del fondo y a 0,97 m de la casa. Se retira y lo reemplaza una viga 2 × 6 de 4 m anclada al muro, que deja libre el frente de la L.</td><td class="num qty">1 un</td></tr>
 
       <tr class="group"><td colspan="3">Gasfitería</td></tr>
       <tr><td><b>Lavacopas en la L</b></td><td>Cuba de acero inoxidable y monomando negro. Agua y desagüe desde la llave existente en el muro del fondo.</td><td class="num qty">1 un · ≈ 1,5 m de recorrido</td></tr>
@@ -404,16 +406,16 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
   </table>
   </div>
   <p class="capt">Referencias técnicas para el techo: NCh1070 (pendientes de cubiertas) y NCh2083
-  (hojalatería y aguas lluvias). Para la plancha acanalada de zinc, Sodimac indica al menos 15% de
-  pendiente, 20% con lluvias moderadas y 25% con lluvias fuertes y viento.</p>
+  (hojalatería y aguas lluvias). Los paños nuevos siguen la pendiente del techo existente.</p>
 </section>
 
 <section>
   <p class="secnum">06b — MATERIALES DEL TECHO Y DEL RADIER</p>
   <h2>Lista de materiales</h2>
   <p class="lede">Calculada con las medidas de terreno. Se cambian solo los 6 paños transparentes, que
-  son los que gotean, con el mismo sistema de los paños que no gotean: tablas de cielo por abajo, fieltro
-  y zinc acanalado del mismo perfil por arriba. A eso se suma el techo nuevo del quincho. Si en terreno
+  son los que gotean, con este sistema, de abajo hacia arriba: cielo machihembrado de 3/4 × 5, listones
+  de pino 2 × 2, OSB de 9,5 mm, fieltro y zinc 5V igual al existente. El techo nuevo del quincho lleva
+  el mismo sistema sobre vigas 2 × 5, y una viga 2 × 6 de 4 m anclada al muro reemplaza al primer pilar. Si en terreno
   ven otra solución o cantidad, indíquenlo en la cotización.</p>
 
   <div class="tablewrap">
@@ -436,15 +438,24 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
   <table>
     <thead><tr><th>Material</th><th>Cálculo</th><th style="text-align:right">Cantidad</th></tr></thead>
     <tbody>
-      <tr class="group"><td colspan="3">Cubierta (22,4 m²)</td></tr>
-      <tr><td><b>Zinc acanalado 0,35 mm × 0,851 × 3,66 m</b></td><td>Mismo perfil y color que el existente. Cortado por paño, aprovechando retazos, más 1 de reserva.</td><td class="num qty">14 planchas</td></tr>
-      <tr><td><b>Cielo machihembrado de pino 1/2 × 4 × 3,2 m</b></td><td>22,4 m² + 10% de merma.</td><td class="num qty">≈ 95 piezas</td></tr>
-      <tr><td><b>Fieltro asfáltico 15 lb</b></td><td>Unos 26 m² con traslapo.</td><td class="num qty">1 rollo de 40 m²</td></tr>
+      <tr class="group"><td colspan="3">Seis paños (18,6 m²)</td></tr>
+      <tr><td><b>Cielo machihembrado de pino seco cepillado 3/4 × 5 × 3,2 m</b></td><td>18,6 m² + 10% de merma, con unos 10 cm útiles por tabla. Confirmar con las medidas de cada paño.</td><td class="num qty">≈ 64 piezas</td></tr>
+      <tr><td><b>Pino dimensionado 2 × 2 × 3,2 m</b></td><td>Listones sobre el cielo, que reciben el OSB.</td><td class="num qty">≈ 14</td></tr>
+      <tr><td><b>OSB estructural 9,5 mm, 122 × 244 cm</b></td><td>18,6 m² más cortes por paño.</td><td class="num qty">7 placas</td></tr>
+      <tr><td><b>Fieltro asfáltico 15 lb</b></td><td>Con traslapo, alcanza también para el techo del quincho.</td><td class="num qty">1 rollo de 40 m²</td></tr>
+      <tr><td><b>Zinc 5V 0,35 mm × 0,895 m, 3,0 m</b></td><td>Igual al existente. Cortadas por paño aprovechando retazos, más 1 de reserva.</td><td class="num qty">13</td></tr>
       <tr><td><b>Tornillos autoperforantes con golilla</b></td><td>Unos 8 por m².</td><td class="num qty">≈ 180</td></tr>
       <tr><td><b>Clavos para el cielo</b></td><td>Clavo de 1½".</td><td class="num qty">1 kg</td></tr>
-      <tr><td><b>Forros de hojalatería y sellante</b></td><td>Encuentros con el zinc existente y los muros.</td><td class="num qty">≈ 20 ml + 3 tubos</td></tr>
-      <tr><td><b>Estructura del techo del quincho</b></td><td>Viga 2×6 × 3,2 m impregnada, costaneras 2×3 × 3,2 m, fijaciones y anclajes al muro.</td><td class="num qty">1 + 3 + fijaciones</td></tr>
-      <tr><td><b>Protector de madera</b></td><td>Tablas y estructura nuevas.</td><td class="num qty">1 galón</td></tr>
+      <tr><td><b>Forros de hojalatería y sellante</b></td><td>Encuentros con el zinc existente y los muros.</td><td class="num qty">≈ 20 ml</td></tr>
+      <tr><td><b>Protector de madera</b></td><td>Cielo y listones nuevos.</td><td class="num qty">1 galón</td></tr>
+      <tr class="group"><td colspan="3">Techo del quincho (3,7 × 1,75 m)</td></tr>
+      <tr><td><b>Viga graduada radiata 2 × 6 × 4 m</b></td><td>Anclada al muro; reemplaza al primer pilar.</td><td class="num qty">1</td></tr>
+      <tr><td><b>Pino seco cepillado 2 × 5 × 3,2 m</b></td><td>Vigas del techo.</td><td class="num qty">6</td></tr>
+      <tr><td><b>Cielo machihembrado 3/4 × 5 × 3,2 m</b></td><td>Mismo cielo de los paños.</td><td class="num qty">20</td></tr>
+      <tr><td><b>Pino dimensionado 2 × 2 × 3,2 m</b></td><td>Listones bajo el OSB.</td><td class="num qty">8</td></tr>
+      <tr><td><b>OSB estructural 9,5 mm</b></td><td></td><td class="num qty">3 placas</td></tr>
+      <tr><td><b>Zinc 5V 0,35 mm × 0,895 m, 2,0 m</b></td><td></td><td class="num qty">5</td></tr>
+      <tr><td><b>Tornillos</b></td><td>Fibrocemento 6 × 1¼ y autoperforantes para techo.</td><td class="num qty">4 cajas</td></tr>
       <tr class="group"><td colspan="3">Aguas lluvias</td></tr>
       <tr><td><b>Canaleta y bajada</b></td><td>Borde hacia el pasto y bajada por el pilar de la terraza.</td><td class="num qty">≈ 8 ml + 1 bajada de 3 m</td></tr>
       <tr class="group"><td colspan="3">Radier de la zona del quincho</td></tr>
@@ -452,8 +463,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
     </tbody>
   </table>
   </div>
-  <p class="capt">Bajo la parrilla y los mesones basta con el radier; el porcelanato va solo en lo que
-  queda a la vista.</p>
+  <p class="capt">El porcelanato cubre todo el radier del quincho, también bajo la parrilla y los mesones.</p>
 </section>
 
 <section>
@@ -498,5 +508,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
   </div>
 </section>
 
-<footer>QUINCHO EN L · PLANOS PARA COTIZAR · V5 · MEDIDAS EN METROS · VERIFICAR EN TERRENO ANTES DE CONSTRUIR</footer>
+<footer>QUINCHO EN L · PLANOS PARA COTIZAR · V5.6 · MEDIDAS EN METROS · VERIFICAR EN TERRENO ANTES DE CONSTRUIR</footer>
 </div>
+</body>
+</html>
